@@ -1,1 +1,1 @@
-Welcome to the noaacap wiki!
+Download the current .deb package.
